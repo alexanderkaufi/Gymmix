@@ -2,246 +2,915 @@
 <html lang="de">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="theme-color" content="#343432">
-  <meta name="description" content="Plane dein Krafttraining, halte Gewicht und Wiederholungen fest und verfolge deine Entwicklung – im Studio oder zu Hause. GymMix für iPhone und Apple Watch.">
-  <title>GymMix – Dein Training. Dein Fortschritt.</title>
-  <link rel="icon" type="image/png" href="_bilder/gymmix-mark.png">
-  <link rel="stylesheet" href="css/style.css?v=20261005-4">
+  <meta name="description" content="Krafttraining mit Plan: Wähle Übungen nach Zielmuskel, halte Gewicht, Wiederholungen und Satzqualität fest und behalte Volumen, Maximallasten und Körpermaße im Blick.">
+  <meta name="apple-itunes-app" content="app-id=6746069110">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="de_DE">
+  <meta property="og:site_name" content="GymMix">
+  <meta property="og:title" content="GymMix – Krafttraining mit Plan. Jede Steigerung im Blick.">
+  <meta property="og:description" content="Wähle Übungen nach Körperteil und Zielmuskel, protokolliere Sätze mit Technikbewertung und verfolge Gesamtvolumen, Maximallasten und Körpermaße – im Studio oder zu Hause.">
+  <meta property="og:image" content="_bilder/gymmix-training-im-studio-1200.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="GymMix – Krafttraining mit Plan. Jede Steigerung im Blick.">
+  <meta name="twitter:description" content="Krafttraining ohne Ballast: Übungen nach Zielmuskel, Satz-Tracking mit 1–5 Sternen und alle Kennzahlen für Studio und zu Hause.">
+  <meta name="twitter:image" content="_bilder/gymmix-training-im-studio-1200.jpg">
+  <title>GymMix – Krafttraining mit Plan. Jede Steigerung im Blick.</title>
+  <link rel="icon" type="image/png" sizes="64x64" href="_bilder/favicon-64.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="_bilder/apple-touch-icon.png">
+  <link rel="stylesheet" href="css/style.css?v=20261128-1">
+  <script src="js/main.js?v=20261128-1" defer></script>
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "SoftwareApplication",
+          "name": "GymMix",
+          "applicationCategory": "HealthApplication",
+          "operatingSystem": "iOS, watchOS",
+          "inLanguage": "de",
+          "description": "Wähle Übungen nach Körperteil und Zielmuskel, halte Gewicht, Wiederholungen und Satzqualität fest und verfolge dein Gesamtvolumen – offline-first im Studio oder zu Hause.",
+          "downloadUrl": "https://apps.apple.com/de/app/gymmix-workoutplan-gym-log/id6746069110",
+          "offers": {
+            "@type": "Offer",
+            "price": "0",
+            "priceCurrency": "EUR"
+          }
+        },
+        {
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "Was kostet GymMix?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Der Download von GymMix ist kostenlos. Für erweiterte Funktionen gibt es optionale In-App-Angebote beziehungsweise ein Abonnement. Da sich Preise je nach Land, Währung und Zeitraum unterscheiden können, wird der aktuell gültige Preis immer direkt vor dem Kauf im App Store angezeigt."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Auf welchen Geräten läuft GymMix?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "GymMix ist für iPhone und Apple Watch verfügbar. Auf der Apple Watch kannst du Sätze und Einheiten direkt am Handgelenk loggen. Die jeweils erforderliche Betriebssystemversion findest du im App Store."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Brauche ich einen Account oder Internet im Studio?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Nein. GymMix ist Offline-First aufgebaut – du kannst deine Trainings, Übungen und Sätze direkt im Studio ohne Account und ohne aktive Internetverbindung dokumentieren."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "In welchen Sprachen ist GymMix verfügbar?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "GymMix ist weltweit in 37 Sprachen lokalisiert und passt sich automatisch an die Sprache deines Geräts an."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Gibt es GymMix für Android?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "GymMix ist derzeit für iPhone und Apple Watch erhältlich. Eine Android-Version wird aktuell nicht angeboten."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Welche Trainingswerte kann ich festhalten?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Du kannst unter anderem Trainingseinheiten, Übungen nach Körperteil und Zielmuskel, Sätze, Gewicht, Wiederholungen, Ausführungsqualität (1–5 Sterne), Trainingsdauer, Gesamtvolumen, Maximallasten sowie Körpergewicht, Umfangsmessungen und BMI dokumentieren."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Wo finde ich Informationen zum Datenschutz?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Die Datenschutzerklärung von Bento Software beschreibt den Umgang mit Daten und die eingesetzten Dienste."
+              }
+            }
+          ]
+        }
+      ]
+    }
+  </script>
 </head>
-<body>
-  <a class="skip-link" href="#inhalt">Zum Inhalt springen</a>
+<body class="bento-home">
+  <a class="skip-link" href="#inhalt" data-i18n="skip">Zum Inhalt springen</a>
 
-  <header class="site-header">
-    <div class="container nav-shell">
-      <a class="brand" href="#start" aria-label="GymMix Startseite">
-        <img src="_bilder/gymmix-mark.png" alt="">
-        <span>GymMix</span>
+  <!-- Bento Floating Pill Header -->
+  <header class="site-header" id="site-header">
+    <div class="container nav">
+      <a class="brand" href="#start" aria-label="GymMix Startseite" data-i18n-aria="brand.aria">
+        <img class="brand-mark" src="_bilder/gymmix-mark.png" width="36" height="36" alt="">
+        <span class="brand-wordmark">
+          <strong>GymMix</strong>
+          <span>FITNESS</span>
+        </span>
       </a>
 
-      <nav class="main-nav" aria-label="Hauptnavigation">
-        <a href="#funktionen">Funktionen</a>
-        <a href="#fortschritt">Fortschritt</a>
-        <a href="#fragen">FAQ</a>
-        <a href="/Gymmix_Manual/handbuch/">Handbuch</a>
+      <nav class="nav-links" aria-label="Hauptnavigation" data-i18n-aria="nav.label">
+        <a class="nav-item" href="#funktionen" data-i18n="nav.features">Funktionen</a>
+        <a class="nav-item" href="#fortschritt" data-i18n="nav.progress">Fortschritt</a>
+        <a class="nav-item" href="#fragen" data-i18n="nav.faq">FAQ</a>
+        <a class="nav-item" href="https://alexanderkaufi.github.io/Gymmix_Manual/de/handbuch/index.html" target="_blank" rel="noopener noreferrer" data-i18n="nav.manual">Handbuch</a>
       </nav>
 
-      <a class="nav-download" href="https://apps.apple.com/app/id6746069110">
-        Im App Store <span aria-hidden="true">↗</span>
-      </a>
+      <div class="nav-actions">
+        <div class="language-switch" role="group" aria-label="Sprache" data-i18n-aria="lang.label">
+          <button type="button" data-language="de" aria-pressed="true">DE</button>
+          <button type="button" data-language="en" aria-pressed="false">EN</button>
+        </div>
+
+        <a class="nav-cta" href="https://apps.apple.com/de/app/gymmix-workoutplan-gym-log/id6746069110" target="_blank" rel="noopener noreferrer" data-store-link>
+          <span><span class="nav-cta-prefix" data-i18n="nav.storePrefix">Im </span><span data-i18n="nav.storeLabel">App Store</span></span>
+          <span aria-hidden="true">↗</span>
+        </a>
+
+        <button
+          id="menu-toggle"
+          class="menu-toggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="mobile-drawer"
+          aria-label="Menü öffnen"
+          data-i18n-aria="nav.open"
+        >
+          <span></span>
+          <span></span>
+        </button>
+      </div>
     </div>
   </header>
 
-  <main id="inhalt">
-    <section class="device-note section" id="start">
-      <div class="container device-note-card">
-        <img class="device-note-image" src="_bilder/gymmix-training-im-studio.png" alt="Ein Sportler schaut im Fitnessstudio auf GymMix auf seinem iPhone" fetchpriority="high">
-        <p class="device-note-slogan" lang="de">
-          <span>Fokus</span>
-          <span>Beständigkeit</span>
-          <span>Erfolg</span>
-        </p>
-      </div>
-      <div class="container device-note-inner">
-        <div>
-          <p class="section-label">Im Studio oder zu Hause</p>
-          <h1>Dein Training bleibt im Blick.</h1>
-        </div>
-        <div class="device-pills" aria-label="Verfügbare Geräte">
-          <span><span aria-hidden="true">●</span> iPhone</span>
-          <span><span aria-hidden="true">⌚</span> Apple Watch</span>
-        </div>
-      </div>
-    </section>
+  <!-- Mobile Navigation Drawer -->
+  <div id="mobile-drawer" class="mobile-drawer" aria-hidden="true">
+    <a class="mobile-drawer-link" href="#funktionen" data-i18n="nav.features">Funktionen</a>
+    <a class="mobile-drawer-link" href="#fortschritt" data-i18n="nav.progress">Fortschritt</a>
+    <a class="mobile-drawer-link" href="#fragen" data-i18n="nav.faq">FAQ</a>
+    <a class="mobile-drawer-link" href="https://alexanderkaufi.github.io/Gymmix_Manual/de/handbuch/index.html" target="_blank" rel="noopener noreferrer" data-i18n="nav.manual">Handbuch</a>
+    <a class="mobile-drawer-link" href="https://apps.apple.com/de/app/gymmix-workoutplan-gym-log/id6746069110" target="_blank" rel="noopener noreferrer" data-store-link data-i18n="nav.drawerCta">Im App Store ↗</a>
+  </div>
 
-    <section class="hero section">
+  <main id="inhalt" tabindex="-1">
+    <!-- Bento Split Hero -->
+    <section class="hero" id="start" aria-labelledby="page-title">
       <div class="container hero-grid">
         <div class="hero-copy">
-          <p class="eyebrow">Dein Training, Schritt für Schritt</p>
-          <h2>Mach aus jeder Einheit<br><span>einen Fortschritt.</span></h2>
-          <p class="hero-lead">
-            Plane dein Krafttraining, halte Gewicht und Wiederholungen fest und verfolge
-            deine Entwicklung – im Studio oder zu Hause.
+          <div class="eyebrow-pill">
+            <span class="eyebrow-dot" aria-hidden="true"></span>
+            <span data-i18n="hero.eyebrow">iPhone &amp; Apple Watch · Krafttraining &amp; Muskelaufbau</span>
+          </div>
+
+          <h1 id="page-title" class="hero-title">
+            <span data-i18n="hero.title1">Krafttraining mit Plan.</span>
+            <span class="hero-title-accent" data-i18n="hero.title2">Jede Steigerung im Blick.</span>
+          </h1>
+
+          <p class="hero-lead" data-i18n="hero.lead">
+            Wähle Übungen nach Körperteil und Zielmuskel, halte Gewicht, Wiederholungen
+            und Satzqualität fest und verfolge dein Gesamtvolumen – im Studio oder zu Hause.
           </p>
 
           <div class="hero-actions">
-            <a class="button button-primary" href="https://apps.apple.com/app/id6746069110">
-              GymMix im App Store <span aria-hidden="true">↗</span>
+            <a class="btn btn-primary" href="https://apps.apple.com/de/app/gymmix-workoutplan-gym-log/id6746069110" target="_blank" rel="noopener noreferrer" data-store-link>
+              <span data-i18n="hero.cta">GymMix im App Store</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M5 12h14"/>
+                <path d="m12 5 7 7-7 7"/>
+              </svg>
             </a>
-            <a class="button button-text" href="#funktionen">
-              Funktionen entdecken <span aria-hidden="true">↓</span>
-            </a>
+            <a class="btn btn-secondary" href="#funktionen" data-i18n="hero.secondary">Funktionen entdecken</a>
           </div>
 
           <div class="hero-meta">
-            <span><span class="meta-dot"></span> Für iPhone und Apple Watch</span>
-            <span>Fokus auf Muskelaufbau und Krafttraining</span>
+            <span class="hero-meta-item">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="6" y="2" width="12" height="20" rx="2.5"/>
+                <path d="M12 18h.01"/>
+              </svg>
+              <span data-i18n="hero.meta1">iPhone &amp; Apple Watch</span>
+            </span>
+            <span class="hero-meta-item">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M2 12s3-7 10-7 10 7 10 7-3 7-10 7-10-7-10-7Z"/>
+                <circle cx="12" cy="12" r="3"/>
+              </svg>
+              <span data-i18n="hero.meta2">Offline-First · Ohne Account</span>
+            </span>
+            <span class="hero-meta-item">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="12" cy="12" r="10"/>
+                <path d="M2 12h20"/>
+                <path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/>
+              </svg>
+              <span data-i18n="hero.meta3">37 Sprachen</span>
+            </span>
           </div>
         </div>
 
-        <div class="hero-visual">
-          <div class="art-card hero-art-card parallax-layer" data-parallax="-32">
-            <img src="_bilder/gymmix-mark-transparent.png" alt="GymMix-Motiv: eine muskulöse Figur beim Anspannen">
-            <span>Muskelaufbau und Krafttraining</span>
-          </div>
-          <div class="hero-poster parallax-layer" data-parallax="18">
-            <img src="_bilder/app-store-fokus.jpg" alt="Ein Sportler öffnet GymMix auf dem iPhone. Das Motiv trägt den Slogan Fokus, Beständigkeit, Erfolg.">
+        <div class="hero-stage">
+          <div class="hero-stage-glow" aria-hidden="true"></div>
+          <div
+            id="hero-slideshow"
+            class="hero-slideshow"
+            role="region"
+            aria-roledescription="carousel"
+            aria-label="GymMix App-Vorschau"
+            data-i18n-aria="slideshow.aria"
+            data-tilt-card
+            tabindex="0"
+          >
+            <div class="slideshow-track">
+              <figure class="slide-item slide-item--cover is-active" data-slide-index="0">
+                <img
+                  src="_bilder/gymmix-training-im-studio-1200.jpg"
+                  srcset="_bilder/gymmix-training-im-studio-1200.jpg 1200w, _bilder/gymmix-training-im-studio.jpg 2103w"
+                  sizes="(max-width: 960px) 92vw, 390px"
+                  width="2103"
+                  height="748"
+                  alt="Ein Sportler schaut im Fitnessstudio auf GymMix auf seinem iPhone"
+                  data-i18n-alt="alt.studio"
+                  fetchpriority="high"
+                  decoding="async"
+                >
+              </figure>
+
+              <figure class="slide-item slide-item--ui" data-slide-index="1" aria-hidden="true">
+                <img
+                  src="_bilder/app-training.png"
+                  width="640"
+                  height="1390"
+                  alt="Trainingsplan mit zusammengestellten Übungen in GymMix"
+                  data-i18n-alt="alt.plan"
+                  decoding="async"
+                >
+              </figure>
+
+              <figure class="slide-item slide-item--ui" data-slide-index="2" aria-hidden="true">
+                <img
+                  src="_bilder/app-exercise.png"
+                  width="640"
+                  height="1390"
+                  alt="Übung Langhantel-Curls in der GymMix-Übungsdatenbank"
+                  data-i18n-alt="alt.exercise"
+                  decoding="async"
+                >
+              </figure>
+
+              <figure class="slide-item slide-item--ui" data-slide-index="3" aria-hidden="true">
+                <img
+                  src="_bilder/app-set.png"
+                  width="640"
+                  height="1390"
+                  alt="Satzansicht mit Gewicht, Wiederholungen und Qualitätsbewertung"
+                  data-i18n-alt="alt.set"
+                  decoding="async"
+                >
+              </figure>
+
+              <figure class="slide-item slide-item--ui" data-slide-index="4" aria-hidden="true">
+                <img
+                  src="_bilder/app-statistics.png"
+                  width="481"
+                  height="1041"
+                  alt="Diagramm aus der GymMix-Trainingsstatistik mit Verlauf und Körperdaten"
+                  data-i18n-alt="alt.stats"
+                  decoding="async"
+                >
+              </figure>
+            </div>
+
+            <button
+              type="button"
+              class="slide-arrow slide-arrow--prev"
+              id="slide-prev"
+              aria-label="Vorherige Ansicht"
+              data-i18n-aria="slideshow.prev"
+            >
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="m15 18-6-6 6-6"/>
+              </svg>
+            </button>
+            <button
+              type="button"
+              class="slide-arrow slide-arrow--next"
+              id="slide-next"
+              aria-label="Nächste Ansicht"
+              data-i18n-aria="slideshow.next"
+            >
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="m9 18 6-6-6-6"/>
+              </svg>
+            </button>
+
+            <div class="slideshow-controls">
+              <div class="slideshow-caption">
+                <strong id="slide-caption-title">Fokus. Beständigkeit. Erfolg.</strong>
+                <span id="slide-caption-sub">Krafttraining im Studio &amp; zu Hause</span>
+              </div>
+
+              <div class="slideshow-nav">
+                <div class="slideshow-dots" role="tablist" aria-label="Ansicht wählen" data-i18n-aria="slideshow.dotsAria">
+                  <button type="button" class="slide-dot is-active" data-slide-dot="0" aria-label="Studio-Ansicht" aria-selected="true"></button>
+                  <button type="button" class="slide-dot" data-slide-dot="1" aria-label="Trainingsplan" aria-selected="false"></button>
+                  <button type="button" class="slide-dot" data-slide-dot="2" aria-label="Übungsdatenbank" aria-selected="false"></button>
+                  <button type="button" class="slide-dot" data-slide-dot="3" aria-label="Satz-Erfassung" aria-selected="false"></button>
+                  <button type="button" class="slide-dot" data-slide-dot="4" aria-label="Statistik" aria-selected="false"></button>
+                </div>
+
+                <button
+                  id="slideshow-toggle"
+                  class="slide-toggle-btn"
+                  type="button"
+                  aria-label="Diashow pausieren"
+                >
+                  <svg class="icon-pause" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <rect x="6" y="5" width="4" height="14" rx="1"/>
+                    <rect x="14" y="5" width="4" height="14" rx="1"/>
+                  </svg>
+                  <svg class="icon-play" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" hidden>
+                    <polygon points="7 5 19 12 7 19"/>
+                  </svg>
+                </button>
+              </div>
+            </div>
           </div>
         </div>
       </div>
-      <div class="hero-bottom-rule" aria-hidden="true"></div>
     </section>
 
-    <section class="intro section">
-      <div class="container intro-grid">
-        <p class="section-label">Krafttraining mit Überblick</p>
-        <div>
-          <h2>Alles Wichtige für dein Training.<br><span>Einfach an einem Ort.</span></h2>
-          <p>
-            GymMix unterstützt dich beim Planen und Protokollieren deines eigenen
-            Trainings. Ohne Umwege findest du deine Einheiten, Übungen und
-            Trainingswerte wieder.
-          </p>
-        </div>
-      </div>
-    </section>
-
-    <section class="features section" id="funktionen">
+    <!-- Bento Grid Section: Workflow, Library Explorer & Progress -->
+    <section id="funktionen" class="section" aria-labelledby="features-title">
       <div class="container">
-        <div class="section-heading">
-          <p class="section-label">So trainierst du mit GymMix</p>
-          <h2>Von der Planung bis zum letzten Satz.</h2>
+        <div class="section-header">
+          <div class="section-heading-group">
+            <p class="section-eyebrow" data-i18n="features.eyebrow">So trainierst du mit GymMix</p>
+            <h2 id="features-title" class="section-title" data-i18n="features.title">Von der Planung bis zum letzten Satz.</h2>
+            <p class="section-subtitle" data-i18n="features.subtitle">
+              Für Einsteiger und Fortgeschrittene: Plane deine Einheiten, protokolliere jeden Satz und prüfe deine Ausführung.
+            </p>
+          </div>
         </div>
 
-        <div class="feature-grid">
-          <article class="feature-card">
-            <div class="feature-media">
-              <img src="_bilder/app-training.png" alt="Trainingsübersicht mit der Möglichkeit, ein Training hinzuzufügen" loading="lazy">
+        <div class="bento-grid">
+          <!-- 01 Planen -->
+          <article class="bento-card card--span-4 reveal">
+            <div class="card-step-copy">
+              <div class="app-header">
+                <div class="app-icon app-icon--step" aria-hidden="true">01</div>
+                <div class="app-heading">
+                  <div class="app-meta-row">
+                    <span class="app-category" data-i18n="c1.cat">Planen</span>
+                    <span class="badge-pill badge-pill--sand" data-i18n="c1.badge">Schritt 1</span>
+                  </div>
+                  <h3 class="app-title" data-i18n="c1.title">Einheit zusammenstellen</h3>
+                </div>
+              </div>
+
+              <p class="app-description" data-i18n="c1.desc">
+                Erstelle eigene Trainings, wähle Körperteil und Zielmuskel und stelle genau die Übungen für deinen Plan zusammen.
+              </p>
+
+              <ul class="feature-list feature-list--duo">
+                <li class="feature-chip">
+                  <span class="feature-chip-title" data-i18n="c1.f1t">Körperteil &amp; Muskel</span>
+                  <span class="feature-chip-desc" data-i18n="c1.f1d">Gezielt auswählen</span>
+                </li>
+                <li class="feature-chip">
+                  <span class="feature-chip-title" data-i18n="c1.f2t">Eigene Pläne</span>
+                  <span class="feature-chip-desc" data-i18n="c1.f2d">Studio &amp; zu Hause</span>
+                </li>
+              </ul>
             </div>
-            <div class="feature-copy">
-              <span class="feature-number">01 / PLANEN</span>
-              <h3>Stell deine Einheit zusammen</h3>
-              <p>Lege Trainings an und wähle die Übungen, die zu deinem Plan passen.</p>
+
+            <div class="ui-media-frame">
+              <button
+                type="button"
+                class="preview-trigger"
+                data-lightbox-src="_bilder/app-training.png"
+                data-lightbox-key="c1"
+                aria-label="Trainingsplan-Screenshot vergrößern"
+                data-i18n-aria="c1.zoomAria"
+              >
+                <img src="_bilder/app-training.png" alt="Trainingsplan mit zusammengestellten Übungen und der Schaltfläche Übung hinzufügen in GymMix" data-i18n-alt="alt.plan" width="640" height="1390" loading="lazy" decoding="async">
+                <span class="zoom-badge" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                    <polyline points="15 3 21 3 21 9"/>
+                    <polyline points="9 21 3 21 3 15"/>
+                    <line x1="21" y1="3" x2="14" y2="10"/>
+                    <line x1="3" y1="21" x2="10" y2="14"/>
+                  </svg>
+                </span>
+              </button>
             </div>
           </article>
 
-          <article class="feature-card feature-card-raised">
-            <div class="feature-media">
-              <img src="_bilder/app-exercise.png" alt="Übung Langhantel-Curls in der GymMix-Übungsdatenbank" loading="lazy">
+          <!-- 02 Auswählen -->
+          <article class="bento-card card--span-4 reveal">
+            <div class="card-step-copy">
+              <div class="app-header">
+                <div class="app-icon app-icon--step" aria-hidden="true">02</div>
+                <div class="app-heading">
+                  <div class="app-meta-row">
+                    <span class="app-category" data-i18n="c2.cat">Auswählen</span>
+                    <span class="badge-pill badge-pill--sand" data-i18n="c2.badge">Schritt 2</span>
+                  </div>
+                  <h3 class="app-title" data-i18n="c2.title">Passende Übung finden</h3>
+                </div>
+              </div>
+
+              <p class="app-description" data-i18n="c2.desc">
+                Wähle aus Geräteübungen, freien Gewichten, Körpergewicht und Aufwärmübungen – oder lege eigene Übungen an.
+              </p>
+
+              <ul class="feature-list feature-list--duo">
+                <li class="feature-chip">
+                  <span class="feature-chip-title" data-i18n="c2.f1t">4 Kategorien</span>
+                  <span class="feature-chip-desc" data-i18n="c2.f1d">Inklusive Aufwärmen</span>
+                </li>
+                <li class="feature-chip">
+                  <span class="feature-chip-title" data-i18n="c2.f2t">Eigene Übungen</span>
+                  <span class="feature-chip-desc" data-i18n="c2.f2d">Frei benennen &amp; nutzen</span>
+                </li>
+              </ul>
             </div>
-            <div class="feature-copy">
-              <span class="feature-number">02 / AUSWÄHLEN</span>
-              <h3>Finde die passende Übung</h3>
-              <p>Nutze die Übungsdatenbank oder ergänze eigene Übungen für dein Training.</p>
+
+            <div class="ui-media-frame">
+              <button
+                type="button"
+                class="preview-trigger"
+                data-lightbox-src="_bilder/app-exercise.png"
+                data-lightbox-key="c2"
+                aria-label="Übungsdatenbank-Screenshot vergrößern"
+                data-i18n-aria="c2.zoomAria"
+              >
+                <img src="_bilder/app-exercise.png" alt="Übung Langhantel-Curls in der GymMix-Übungsdatenbank" data-i18n-alt="alt.exercise" width="640" height="1390" loading="lazy" decoding="async">
+                <span class="zoom-badge" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                    <polyline points="15 3 21 3 21 9"/>
+                    <polyline points="9 21 3 21 3 15"/>
+                    <line x1="21" y1="3" x2="14" y2="10"/>
+                    <line x1="3" y1="21" x2="10" y2="14"/>
+                  </svg>
+                </span>
+              </button>
             </div>
           </article>
 
-          <article class="feature-card">
-            <div class="feature-media">
-              <img src="_bilder/app-set.png" alt="Satzansicht mit Gewicht, Wiederholungen und Qualitätsbewertung" loading="lazy">
+          <!-- 03 Erfassen -->
+          <article class="bento-card card--span-4 reveal">
+            <div class="card-step-copy">
+              <div class="app-header">
+                <div class="app-icon app-icon--step" aria-hidden="true">03</div>
+                <div class="app-heading">
+                  <div class="app-meta-row">
+                    <span class="app-category" data-i18n="c3.cat">Erfassen</span>
+                    <span class="badge-pill badge-pill--sand" data-i18n="c3.badge">Schritt 3</span>
+                  </div>
+                  <h3 class="app-title" data-i18n="c3.title">Satz für Satz festhalten</h3>
+                </div>
+              </div>
+
+              <p class="app-description" data-i18n="c3.desc">
+                Lege Wiederholungen fest, passe Gewichte direkt oder per Schrittweite an und bewerte deine Ausführung mit 1 bis 5 Sternen.
+              </p>
+
+              <ul class="feature-list feature-list--duo">
+                <li class="feature-chip">
+                  <span class="feature-chip-title" data-i18n="c3.f1t">Schnelle Eingabe</span>
+                  <span class="feature-chip-desc" data-i18n="c3.f1d">Direkt oder per Schrittweite</span>
+                </li>
+                <li class="feature-chip">
+                  <span class="feature-chip-title" data-i18n="c3.f2t">1–5 Sterne</span>
+                  <span class="feature-chip-desc" data-i18n="c3.f2d">Ausführungsqualität</span>
+                </li>
+              </ul>
             </div>
-            <div class="feature-copy">
-              <span class="feature-number">03 / ERFASSEN</span>
-              <h3>Halte jeden Satz fest</h3>
-              <p>Trage Gewicht und Wiederholungen direkt ein und dokumentiere deine Einheit.</p>
+
+            <div class="ui-media-frame">
+              <button
+                type="button"
+                class="preview-trigger"
+                data-lightbox-src="_bilder/app-set.png"
+                data-lightbox-key="c3"
+                aria-label="Satzansicht-Screenshot vergrößern"
+                data-i18n-aria="c3.zoomAria"
+              >
+                <img src="_bilder/app-set.png" alt="Satzansicht mit Gewicht, Wiederholungen und Qualitätsbewertung" data-i18n-alt="alt.set" width="640" height="1390" loading="lazy" decoding="async">
+                <span class="zoom-badge" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                    <polyline points="15 3 21 3 21 9"/>
+                    <polyline points="9 21 3 21 3 15"/>
+                    <line x1="21" y1="3" x2="14" y2="10"/>
+                    <line x1="3" y1="21" x2="10" y2="14"/>
+                  </svg>
+                </span>
+              </button>
+            </div>
+          </article>
+
+          <!-- Interactive Library Explorer (Span 12) -->
+          <article class="bento-card card--full library-card reveal">
+            <div class="library-layout">
+              <div class="library-head">
+                <div class="app-meta-row">
+                  <span class="app-category" data-i18n="lib.cat">Übungsbibliothek</span>
+                  <span class="badge-pill badge-pill--sand" data-i18n="lib.badge">4 Bereiche + Eigene</span>
+                </div>
+                <h3 class="app-title app-title--lg" data-i18n="lib.title">Strukturiert nach Körperteil und Zielmuskel</h3>
+                <p class="app-description" data-i18n="lib.desc">
+                  Ob am Gerät, mit freien Gewichten oder ohne Equipment – wähle erst Körperteil (z. B. Arme, Rücken, Beine) und Zielmuskel oder ergänze eigene Übungen.
+                </p>
+
+                <div class="library-tabs" role="tablist" aria-label="Übungskategorien" data-i18n-aria="lib.tabsAria">
+                  <button type="button" class="library-tab is-active" data-lib-tab="machines" role="tab" aria-selected="true" data-i18n="lib.t1">Geräte</button>
+                  <button type="button" class="library-tab" data-lib-tab="weights" role="tab" aria-selected="false" data-i18n="lib.t2">Freie Gewichte</button>
+                  <button type="button" class="library-tab" data-lib-tab="bodyweight" role="tab" aria-selected="false" data-i18n="lib.t3">Körpergewicht</button>
+                  <button type="button" class="library-tab" data-lib-tab="warmup" role="tab" aria-selected="false" data-i18n="lib.t4">Aufwärmen</button>
+                </div>
+              </div>
+
+              <div class="library-panel" id="library-panel" role="tabpanel" aria-live="polite">
+                <span class="library-panel-kicker" id="lib-kicker">Kategorie 1 von 4</span>
+                <strong class="library-panel-title" id="lib-panel-title">Geräteübungen</strong>
+                <p class="library-panel-copy" id="lib-panel-copy">
+                  Geführte Bewegungen für Studio-Training – sauber geordnet nach Muskelgruppe mit klaren Schrittweiten am Gewicht.
+                </p>
+                <div class="library-tags" id="lib-panel-tags">
+                  <span>Beinpresse &amp; Hackenschmidt</span>
+                  <span>Latzug &amp; Rudern</span>
+                  <span>Brust- &amp; Schulterpresse</span>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- 04 Fortschritt & Statistik (Span 7) -->
+          <article id="fortschritt" class="bento-card card--span-7 reveal">
+            <div class="progress-layout">
+              <div class="progress-copy">
+                <div class="app-header">
+                  <div class="app-icon app-icon--glyph" aria-hidden="true">
+                    <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M3 3v18h18"/>
+                      <path d="m19 9-5 5-4-4-3 3"/>
+                    </svg>
+                  </div>
+                  <div class="app-heading">
+                    <div class="app-meta-row">
+                      <span class="app-category" data-i18n="c4.cat">Auswertung</span>
+                      <span class="badge-pill badge-pill--sand" data-i18n="c4.badge">Verlauf</span>
+                    </div>
+                    <h3 class="app-title app-title--lg" data-i18n="c4.title">Dein Fortschritt in klaren Zahlen.</h3>
+                  </div>
+                </div>
+
+                <p class="app-description" data-i18n="c4.desc">
+                  GymMix speichert deine Trainingshistorie und zeigt Trainingsdauer, Gesamtvolumen
+                  und Maximallasten – ergänzt durch Körpergewicht, Umfangsmessungen und BMI.
+                </p>
+
+                <ul class="feature-list feature-list--duo">
+                  <li class="feature-chip">
+                    <span class="feature-chip-title" data-i18n="c4.f1t">Trainingsarchiv</span>
+                    <span class="feature-chip-desc" data-i18n="c4.f1d">Dauer &amp; Einheiten</span>
+                  </li>
+                  <li class="feature-chip">
+                    <span class="feature-chip-title" data-i18n="c4.f2t">Gesamtvolumen</span>
+                    <span class="feature-chip-desc" data-i18n="c4.f2d">Bewegte Last</span>
+                  </li>
+                  <li class="feature-chip">
+                    <span class="feature-chip-title" data-i18n="c4.f3t">Maximallasten</span>
+                    <span class="feature-chip-desc" data-i18n="c4.f3d">Persönliche Bestwerte</span>
+                  </li>
+                  <li class="feature-chip">
+                    <span class="feature-chip-title" data-i18n="c4.f4t">Körpermaße &amp; BMI</span>
+                    <span class="feature-chip-desc" data-i18n="c4.f4d">Umfänge &amp; Gewicht</span>
+                  </li>
+                </ul>
+              </div>
+
+              <figure class="progress-stage">
+                <button
+                  type="button"
+                  class="preview-trigger preview-trigger--stats"
+                  data-lightbox-src="_bilder/app-statistics.png"
+                  data-lightbox-key="c4"
+                  aria-label="Statistik-Screenshot vergrößern"
+                  data-i18n-aria="c4.zoomAria"
+                >
+                  <img src="_bilder/app-statistics.png" alt="Diagramm aus der GymMix-Trainingsstatistik mit Trainingsverlauf, Gewichtskennzahlen und Körperdaten" data-i18n-alt="alt.stats" width="481" height="1041" loading="lazy" decoding="async">
+                  <span class="zoom-badge" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                      <polyline points="15 3 21 3 21 9"/>
+                      <polyline points="9 21 3 21 3 15"/>
+                      <line x1="21" y1="3" x2="14" y2="10"/>
+                      <line x1="3" y1="21" x2="10" y2="14"/>
+                    </svg>
+                  </span>
+                </button>
+                <figcaption data-i18n="c4.caption">Trainingsverläufe und Kennzahlen in GymMix</figcaption>
+              </figure>
+            </div>
+          </article>
+
+          <!-- 05 Studio & Geräte Card (Span 5) -->
+          <article class="bento-card card--span-5 reveal">
+            <div class="app-header">
+              <div class="app-icon app-icon--cover">
+                <img src="_bilder/gymmix-mark.png" width="64" height="64" alt="" loading="lazy" decoding="async">
+              </div>
+              <div class="app-heading">
+                <div class="app-meta-row">
+                  <span class="app-category" data-i18n="c5.cat">iPhone &amp; Watch · Fitness</span>
+                  <span class="badge-pill badge-pill--flagship" data-i18n="c5.badge">App Store</span>
+                </div>
+                <h3 class="app-title" data-i18n="c5.title">Ruhig trainieren. Ohne Ablenkung.</h3>
+              </div>
+            </div>
+
+            <div class="app-body">
+              <p class="app-description" data-i18n="c5.desc">
+                Schlanke Bedienung für den Satz zwischendurch: Ob am Gerät im Studio oder mit Kurzhanteln daheim – komplett offline und ohne Account-Zwang.
+              </p>
+
+              <div class="gymmix-media-frame">
+                <img
+                  src="_bilder/gymmix-training-im-studio-1200.jpg"
+                  srcset="_bilder/gymmix-training-im-studio-1200.jpg 1200w, _bilder/gymmix-training-im-studio.jpg 2103w"
+                  sizes="(max-width: 960px) 92vw, 460px"
+                  width="2103"
+                  height="748"
+                  alt="Ein Sportler nutzt GymMix auf dem iPhone im Fitnessstudio"
+                  data-i18n-alt="alt.studioUse"
+                  loading="lazy"
+                  decoding="async"
+                >
+              </div>
+
+              <ul class="feature-list feature-list--grid">
+                <li class="feature-chip">
+                  <span class="feature-chip-title" data-i18n="c5.f1t">iPhone &amp; Watch</span>
+                  <span class="feature-chip-desc" data-i18n="c5.f1d">Am Handgelenk loggen</span>
+                </li>
+                <li class="feature-chip">
+                  <span class="feature-chip-title" data-i18n="c5.f2t">Offline-First</span>
+                  <span class="feature-chip-desc" data-i18n="c5.f2d">Ohne Account im Studio</span>
+                </li>
+                <li class="feature-chip">
+                  <span class="feature-chip-title" data-i18n="c5.f3t">37 Sprachen</span>
+                  <span class="feature-chip-desc" data-i18n="c5.f3d">Weltweit lokalisiert</span>
+                </li>
+              </ul>
+            </div>
+
+            <div class="card-explore-row">
+              <a class="card-explore-link" href="https://alexanderkaufi.github.io/Gymmix_Manual/de/handbuch/index.html" target="_blank" rel="noopener noreferrer">
+                <span data-i18n="c5.link">Handbuch öffnen</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M5 12h14"/>
+                  <path d="m12 5 7 7-7 7"/>
+                </svg>
+              </a>
             </div>
           </article>
         </div>
       </div>
     </section>
 
-    <section class="progress section" id="fortschritt">
-      <div class="container progress-panel">
-        <div class="progress-copy">
-          <p class="section-label">Deine Entwicklung im Blick</p>
-          <h2>Mach deine Entwicklung sichtbar.</h2>
-          <p>
-            GymMix hält deine Einheiten fest und zeigt Trainingsdauer, Gesamtvolumen,
-            Maximallasten und Körperdaten. So kannst du deinen Verlauf später wieder ansehen.
-          </p>
-          <ul class="progress-list">
-            <li>Trainingsverlauf</li>
-            <li>Trainingsdauer</li>
-            <li>Gesamtvolumen</li>
-            <li>Maximalgewichte</li>
-            <li>Körpermaße</li>
-          </ul>
+    <!-- Bento Highlights Strip (2x2 Grid) -->
+    <section class="section section--compact" aria-labelledby="highlights-title">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-heading-group">
+            <p class="section-eyebrow" data-i18n="hl.eyebrow">Auf einen Blick</p>
+            <h2 id="highlights-title" class="section-title" data-i18n="hl.title">Gemacht für fokussiertes Training.</h2>
+          </div>
         </div>
-        <figure class="progress-screen">
-          <img src="_bilder/app-statistics.png" alt="Diagramm aus der GymMix-Trainingsstatistik mit zeitlichem Trainingsverlauf" loading="lazy">
-          <figcaption>Trainingsverläufe und Kennzahlen in GymMix</figcaption>
-        </figure>
+
+        <div class="services-grid services-grid--quad">
+          <article class="service-card reveal">
+            <div class="service-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M9 4V2.5A1.5 1.5 0 0 1 10.5 1h3A1.5 1.5 0 0 1 15 2.5V4M9 20v1.5A1.5 1.5 0 0 0 10.5 23h3a1.5 1.5 0 0 0 1.5-1.5V20"/>
+                <rect x="6" y="4" width="12" height="16" rx="4"/>
+              </svg>
+            </div>
+            <h3 class="service-title" data-i18n="hl.s1t">Apple Watch am Handgelenk</h3>
+            <p class="service-description" data-i18n="hl.s1d">
+              Plane am iPhone und logge deine Sätze direkt am Handgelenk – so bleibt das Handy zwischen den Übungen in der Tasche.
+            </p>
+          </article>
+
+          <article class="service-card service-card--featured reveal">
+            <div class="service-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/>
+              </svg>
+            </div>
+            <h3 class="service-title" data-i18n="hl.s2t">Saubere Ausführung</h3>
+            <p class="service-description" data-i18n="hl.s2d">
+              Bewerte jeden Satz subjektiv mit 1 bis 5 Sternen. So siehst du nicht nur höhere Gewichte, sondern auch, wann die Technik wirklich sitzt.
+            </p>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="service-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10"/>
+                <path d="m9 12 2 2 4-4"/>
+              </svg>
+            </div>
+            <h3 class="service-title" data-i18n="hl.s3t">Offline-First &amp; ohne Account</h3>
+            <p class="service-description" data-i18n="hl.s3d">
+              Keine Registrierung, kein Empfangsproblem im Keller-Studio – deine Trainingsdaten stehen sofort lokal bereit, in 37 Sprachen.
+            </p>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="service-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20"/>
+              </svg>
+            </div>
+            <h3 class="service-title" data-i18n="hl.s4t">Ausführliches Handbuch</h3>
+            <p class="service-description" data-i18n="hl.s4d">
+              Alle Funktionen, Schrittweiten und Auswertungen sind im Online-Handbuch Schritt für Schritt erklärt.
+            </p>
+            <a class="service-cta" href="https://alexanderkaufi.github.io/Gymmix_Manual/de/handbuch/index.html" target="_blank" rel="noopener noreferrer">
+              <span data-i18n="hl.s4cta">Zum Handbuch</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M5 12h14"/>
+                <path d="m12 5 7 7-7 7"/>
+              </svg>
+            </a>
+          </article>
+        </div>
       </div>
     </section>
 
-    <section class="faq section" id="fragen">
+    <!-- Bento FAQ Section -->
+    <section class="section" id="fragen" aria-labelledby="faq-title">
       <div class="container faq-layout">
         <div class="faq-heading">
-          <p class="section-label">Gut zu wissen</p>
-          <h2>Häufige Fragen</h2>
-          <p>Das Wichtigste zu GymMix, Geräten und Download.</p>
+          <p class="section-eyebrow" data-i18n="faq.eyebrow">Gut zu wissen</p>
+          <h2 id="faq-title" class="section-title" data-i18n="faq.title">Häufige Fragen</h2>
+          <p class="section-subtitle" data-i18n="faq.subtitle">Das Wichtigste zu GymMix, Geräten, Preisen und Datenschutz.</p>
         </div>
-        <div class="faq-list">
-          <details>
-            <summary>Was kostet GymMix?</summary>
-            <p>Der Download ist kostenlos. Im deutschen App Store wird derzeit ein Jahresabo für 4,99&nbsp;€ angeboten. Der aktuelle Preis wird vor dem Kauf im App Store angezeigt. <a href="https://apps.apple.com/de/app/gymmix-workoutplan-gym-log/id6746069110">Preis im App Store ansehen</a>.</p>
-          </details>
-          <details>
-            <summary>Auf welchen Geräten läuft GymMix?</summary>
-            <p>GymMix ist für iPhone und Apple Watch verfügbar. Die jeweils erforderliche Betriebssystemversion findest du im App Store.</p>
-          </details>
-          <details>
-            <summary>Gibt es GymMix für Android?</summary>
-            <p>GymMix ist derzeit für iPhone und Apple Watch erhältlich. Eine Android-Version wird aktuell nicht angeboten.</p>
-          </details>
-          <details>
-            <summary>Welche Trainingswerte kann ich festhalten?</summary>
-            <p>Du kannst unter anderem Trainingseinheiten, Sätze, Gewicht, Wiederholungen, Dauer, Gesamtvolumen, Maximallasten und Körpermaße dokumentieren.</p>
-          </details>
-          <details>
-            <summary>Wo finde ich Informationen zum Datenschutz?</summary>
-            <p>Die <a href="https://bentosoftware.com/app-privacy">Datenschutzerklärung von Bento Software</a> beschreibt den Umgang mit Daten und die eingesetzten Dienste.</p>
-          </details>
+
+        <div class="bento-card faq-card reveal">
+          <div class="faq-list">
+            <details>
+              <summary data-i18n="faq.q1">Was kostet GymMix?</summary>
+              <p>
+                <span data-i18n="faq.a1">Der Download von GymMix ist kostenlos. Für erweiterte Funktionen gibt es optionale In-App-Angebote beziehungsweise ein Abonnement. Da sich Preise je nach Land, Währung und Zeitraum unterscheiden können, wird dir der aktuell gültige Preis immer direkt vor dem Kauf im App Store angezeigt.</span>
+                <a href="https://apps.apple.com/de/app/gymmix-workoutplan-gym-log/id6746069110" target="_blank" rel="noopener noreferrer" data-store-link data-i18n="faq.a1Link">Preise im App Store ansehen</a>.
+              </p>
+            </details>
+            <details>
+              <summary data-i18n="faq.q2">Auf welchen Geräten läuft GymMix?</summary>
+              <p data-i18n="faq.a2">GymMix ist für iPhone und Apple Watch verfügbar. Auf der Apple Watch kannst du Sätze und Einheiten direkt am Handgelenk loggen. Die jeweils erforderliche Betriebssystemversion findest du im App Store.</p>
+            </details>
+            <details>
+              <summary data-i18n="faq.q3">Brauche ich einen Account oder Internet im Studio?</summary>
+              <p data-i18n="faq.a3">Nein. GymMix ist Offline-First aufgebaut – du kannst deine Trainings, Übungen und Sätze direkt im Studio ohne Account und ohne aktive Internetverbindung dokumentieren.</p>
+            </details>
+            <details>
+              <summary data-i18n="faq.q4">In welchen Sprachen ist GymMix verfügbar?</summary>
+              <p data-i18n="faq.a4">GymMix ist weltweit in 37 Sprachen lokalisiert und richtet sich automatisch nach der Systemsprache deines Geräts.</p>
+            </details>
+            <details>
+              <summary data-i18n="faq.q5">Gibt es GymMix für Android?</summary>
+              <p data-i18n="faq.a5">GymMix ist derzeit für iPhone und Apple Watch erhältlich. Eine Android-Version wird aktuell nicht angeboten.</p>
+            </details>
+            <details>
+              <summary data-i18n="faq.q6">Welche Trainingswerte kann ich festhalten?</summary>
+              <p data-i18n="faq.a6">Du kannst unter anderem Trainingseinheiten, Übungen nach Körperteil und Zielmuskel, Sätze, Gewicht, Wiederholungen, Ausführungsqualität (1–5 Sterne), Trainingsdauer, Gesamtvolumen, Maximallasten sowie Körpergewicht, Umfangsmessungen und BMI dokumentieren.</p>
+            </details>
+            <details>
+              <summary data-i18n="faq.q7">Wo finde ich Informationen zum Datenschutz?</summary>
+              <p>
+                <span data-i18n="faq.a7pre">Die</span>
+                <a href="https://bentosoftware.com/app-privacy" target="_blank" rel="noopener noreferrer" data-i18n="faq.a7link">Datenschutzerklärung von Bento Software</a>
+                <span data-i18n="faq.a7post">beschreibt den Umgang mit Daten und die eingesetzten Dienste.</span>
+              </p>
+            </details>
+          </div>
         </div>
       </div>
     </section>
 
-    <section class="download section" id="download">
-      <div class="container download-panel">
-        <div class="download-copy">
-          <p class="section-label">Dein nächstes Training wartet</p>
-          <h2>Mach deinen Fortschritt sichtbar.</h2>
-          <p>
-            Öffne GymMix im App Store und bring Planung, Training und Verlauf
-            an einem Ort zusammen.
-          </p>
-          <a class="button button-primary" href="https://apps.apple.com/app/id6746069110">
-            GymMix im App Store <span aria-hidden="true">↗</span>
+    <!-- Bento Conversion CTA Banner -->
+    <section class="section section--cta" id="download" aria-labelledby="cta-title">
+      <div class="container">
+        <div class="cta-banner reveal">
+          <svg class="cta-motif" viewBox="0 0 240 240" fill="none" aria-hidden="true">
+            <rect x="24" y="24" width="84" height="84" rx="22" stroke="currentColor" stroke-width="10"/>
+            <rect x="132" y="24" width="84" height="84" rx="22" stroke="currentColor" stroke-width="10"/>
+            <rect x="24" y="132" width="84" height="84" rx="22" stroke="currentColor" stroke-width="10"/>
+            <rect x="132" y="132" width="84" height="84" rx="22" stroke="currentColor" stroke-width="10"/>
+          </svg>
+
+          <div class="cta-banner-copy">
+            <div class="cta-banner-kicker">
+              <img class="cta-icon" src="_bilder/gymmix-mark.png" width="44" height="44" alt="" loading="lazy" decoding="async">
+              <p class="cta-eyebrow" data-i18n="cta.eyebrow">Fokus. Beständigkeit. Erfolg.</p>
+            </div>
+            <h2 id="cta-title" class="cta-banner-title">
+              <span data-i18n="cta.title1">Plane dein Training.</span>
+              <em data-i18n="cta.title2">Sieh deinen Fortschritt.</em>
+            </h2>
+            <p class="cta-banner-text" data-i18n="cta.text">
+              Lege deinen Plan an, halte Gewicht, Wiederholungen und Technikbewertung fest
+              und verfolge deine Steigerungen – Einheit für Einheit.
+            </p>
+
+            <div class="cta-banner-buttons">
+              <a class="btn cta-primary" href="https://apps.apple.com/de/app/gymmix-workoutplan-gym-log/id6746069110" target="_blank" rel="noopener noreferrer" data-store-link>
+                <span data-i18n="cta.btn1">GymMix im App Store</span>
+                <span aria-hidden="true">↗</span>
+              </a>
+              <a class="btn cta-secondary" href="https://alexanderkaufi.github.io/Gymmix_Manual/de/handbuch/index.html" target="_blank" rel="noopener noreferrer">
+                <span data-i18n="cta.btn2">Handbuch ansehen</span>
+              </a>
+            </div>
+          </div>
+
+          <a class="qr-card" href="https://apps.apple.com/de/app/gymmix-workoutplan-gym-log/id6746069110" target="_blank" rel="noopener noreferrer" data-store-link aria-label="GymMix im App Store öffnen" data-i18n-aria="cta.qrAria">
+            <img src="_bilder/gymmix-app-store-qr.png" alt="QR-Code zum GymMix App-Store-Eintrag" data-i18n-alt="alt.qr" width="1024" height="1024" loading="lazy" decoding="async">
+            <span data-i18n="cta.qrLabel">Mit dem iPhone scannen</span>
           </a>
         </div>
-        <a class="qr-card" href="https://apps.apple.com/app/id6746069110" aria-label="GymMix im App Store öffnen">
-          <img src="_bilder/gymmix-app-store-qr.png" alt="QR-Code zum GymMix App-Store-Eintrag" loading="lazy">
-          <span>Mit dem iPhone scannen</span>
-        </a>
       </div>
     </section>
   </main>
 
+  <!-- Screenshot Lightbox Modal -->
+  <dialog id="image-lightbox" class="lightbox" aria-labelledby="lightbox-caption">
+    <div class="lightbox-frame">
+      <div class="lightbox-bar">
+        <p id="lightbox-caption" class="lightbox-caption"></p>
+        <button type="button" id="lightbox-close" class="lightbox-close" aria-label="Vorschau schließen" data-i18n-aria="lightbox.close">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="18" y1="6" x2="6" y2="18"/>
+            <line x1="6" y1="6" x2="18" y2="18"/>
+          </svg>
+        </button>
+      </div>
+      <div class="lightbox-media">
+        <img id="lightbox-img" src="_bilder/app-training.png" alt="" width="640" height="1390">
+      </div>
+    </div>
+  </dialog>
+
+  <!-- Bento Dark Footer -->
   <footer class="site-footer">
-    <div class="container footer-inner">
-      <a class="brand footer-brand" href="#start">
-        <img src="_bilder/gymmix-mark.png" alt="">
-        <span>GymMix</span>
-      </a>
-      <p>Fokus. Beständigkeit. Erfolg.</p>
-      <nav aria-label="Weitere Informationen">
-        <a href="/Gymmix_Manual/handbuch/">Handbuch</a>
-        <a href="/Gymmix_Manual/legal/impressum.html">Impressum</a>
-        <a href="/Gymmix_Manual/legal/datenschutz.html">Datenschutz</a>
-      </nav>
-      <span class="copyright">© 2026 GymMix</span>
+    <div class="container">
+      <div class="footer-top">
+        <div>
+          <a class="brand" href="#start" aria-label="GymMix – Zurück nach oben" data-i18n-aria="footer.backTopAria">
+            <img class="brand-mark" src="_bilder/gymmix-mark.png" width="32" height="32" alt="" loading="lazy" decoding="async">
+            <span class="brand-wordmark">
+              <strong>GymMix</strong>
+              <span>FITNESS</span>
+            </span>
+          </a>
+          <p class="footer-tagline" data-i18n="footer.tagline">Fokus. Beständigkeit. Erfolg.</p>
+        </div>
+
+        <nav class="footer-links" aria-label="Footer-Navigation" data-i18n-aria="footer.navAria">
+          <a class="footer-link" href="#funktionen" data-i18n="nav.features">Funktionen</a>
+          <a class="footer-link" href="#fortschritt" data-i18n="nav.progress">Fortschritt</a>
+          <a class="footer-link" href="#fragen" data-i18n="nav.faq">FAQ</a>
+          <a class="footer-link" href="https://alexanderkaufi.github.io/Gymmix_Manual/de/handbuch/index.html" target="_blank" rel="noopener noreferrer" data-i18n="nav.manual">Handbuch</a>
+          <a class="footer-link" href="https://apps.apple.com/de/app/gymmix-workoutplan-gym-log/id6746069110" target="_blank" rel="noopener noreferrer" data-store-link data-i18n="nav.storeLabel">App Store</a>
+        </nav>
+      </div>
+
+      <p class="footer-word" aria-hidden="true">GYMMIX</p>
+
+      <div class="footer-bottom">
+        <span>© <span data-year>2026</span> GymMix</span>
+        <nav class="footer-legal" aria-label="Rechtliche Hinweise" data-i18n-aria="footer.legalAria">
+          <a class="footer-legal-link" href="https://bentosoftware.com/app-privacy" target="_blank" rel="noopener noreferrer" data-i18n="footer.privacy">Datenschutz</a>
+          <span aria-hidden="true">·</span>
+          <a class="footer-legal-link" href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank" rel="noopener noreferrer" data-i18n="footer.terms">Nutzungsbedingungen</a>
+          <span aria-hidden="true">·</span>
+          <a class="footer-legal-link" href="https://bentosoftware.com/contact.html" target="_blank" rel="noopener noreferrer" data-i18n="footer.contact">Kontakt &amp; Support</a>
+        </nav>
+        <a class="footer-top-link" href="#start"><span data-i18n="footer.top">Nach oben</span> <span aria-hidden="true">↑</span></a>
+      </div>
     </div>
   </footer>
-  <script src="js/parallax.js" defer></script>
 </body>
 </html>
