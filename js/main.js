@@ -4,6 +4,7 @@
 
   const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
   const finePointer = window.matchMedia("(hover: hover) and (pointer: fine)");
+  const compactHero = window.matchMedia("(max-width: 767px)");
 
   const STORE_URLS = {
     de: "https://apps.apple.com/de/app/gymmix-workoutplan-gym-log/id6746069110",
@@ -116,9 +117,16 @@
       "nav.close": "Menü schließen",
 
       "hero.eyebrow": "iPhone & Apple Watch · Krafttraining & Muskelaufbau",
+      "hero.mobileEyebrow": "Für iPhone und Apple Watch",
+      "hero.focus": "Fokus.",
+      "hero.consistency": "Beständigkeit.",
+      "hero.success": "Erfolg.",
       "hero.title1": "Krafttraining mit Plan.",
       "hero.title2": "Jede Steigerung im Blick.",
       "hero.lead": "Wähle Übungen nach Körperteil und Zielmuskel, halte Gewicht, Wiederholungen und Satzqualität fest und verfolge dein Gesamtvolumen – im Studio oder zu Hause.",
+      "hero.mobileLead": "Plane deine Übungen, halte Gewichte und Wiederholungen fest und sieh, wie du stärker wirst.",
+      "hero.previewLabel": "So sieht GymMix aus",
+      "hero.previewText": "Wähle die Übungen für deinen nächsten Trainingstag aus.",
       "hero.cta": "GymMix im App Store",
       "hero.secondary": "Funktionen entdecken",
       "hero.meta1": "iPhone & Apple Watch",
@@ -129,6 +137,11 @@
       "slideshow.prev": "Vorherige Ansicht",
       "slideshow.next": "Nächste Ansicht",
       "slideshow.dotsAria": "Ansicht wählen",
+      "slideshow.studio": "Studio-Ansicht",
+      "slideshow.plan": "Trainingsplan",
+      "slideshow.library": "Übungsdatenbank",
+      "slideshow.set": "Satz-Erfassung",
+      "slideshow.stats": "Statistik",
       "slideshow.pause": "Diashow pausieren",
       "slideshow.play": "Diashow abspielen",
 
@@ -281,9 +294,16 @@
       "nav.close": "Close menu",
 
       "hero.eyebrow": "iPhone & Apple Watch · Strength & Hypertrophy",
+      "hero.mobileEyebrow": "For iPhone and Apple Watch",
+      "hero.focus": "Focus.",
+      "hero.consistency": "Consistency.",
+      "hero.success": "Progress.",
       "hero.title1": "Structured strength training.",
       "hero.title2": "Every gain in view.",
       "hero.lead": "Choose exercises by body part and target muscle, log weight, reps, and set quality, and track your total volume – at the gym or at home.",
+      "hero.mobileLead": "Plan your exercises, log your weights and reps, and see how you get stronger.",
+      "hero.previewLabel": "See GymMix in action",
+      "hero.previewText": "Pick the exercises for your next workout.",
       "hero.cta": "GymMix on the App Store",
       "hero.secondary": "Explore features",
       "hero.meta1": "iPhone & Apple Watch",
@@ -294,6 +314,11 @@
       "slideshow.prev": "Previous view",
       "slideshow.next": "Next view",
       "slideshow.dotsAria": "Choose view",
+      "slideshow.studio": "Gym view",
+      "slideshow.plan": "Training plan",
+      "slideshow.library": "Exercise library",
+      "slideshow.set": "Set logging",
+      "slideshow.stats": "Statistics",
       "slideshow.pause": "Pause slideshow",
       "slideshow.play": "Play slideshow",
 
@@ -540,9 +565,13 @@
   const nextBtn = document.getElementById("slide-next");
   const captionTitle = document.getElementById("slide-caption-title");
   const captionSub = document.getElementById("slide-caption-sub");
+  const slideCaption = captionTitle?.parentElement;
   const iconPause = toggleBtn?.querySelector(".icon-pause");
   const iconPlay = toggleBtn?.querySelector(".icon-play");
   let timerId = null;
+  let pointerOverSlideshow = false;
+  let focusInSlideshow = false;
+  let playbackRequested = false;
 
   const updateSlideCaption = () => {
     const list = slideCaptions[currentLang] || slideCaptions.de;
@@ -561,9 +590,11 @@
       slide.setAttribute("aria-hidden", String(!active));
     });
     dots.forEach((dot, i) => {
-      const active = i === currentSlide;
-      dot.classList.toggle("is-active", active);
-      dot.setAttribute("aria-selected", String(active));
+      if (i === currentSlide) {
+        dot.setAttribute("aria-current", "true");
+      } else {
+        dot.removeAttribute("aria-current");
+      }
     });
     updateSlideCaption();
   };
@@ -576,10 +607,12 @@
     if (iconPlay) iconPlay.hidden = !paused;
   };
 
-  const startTimer = () => {
-    if (timerId) window.clearInterval(timerId);
-    if (paused || slides.length < 2) return;
-    timerId = window.setInterval(() => showSlide(currentSlide + 1), 4200);
+  const updateRotation = () => {
+    if (timerId !== null) window.clearInterval(timerId);
+    const interactionPausesRotation = !playbackRequested && (pointerOverSlideshow || focusInSlideshow);
+    const shouldRotate = !compactHero.matches && !paused && !interactionPausesRotation && slides.length > 1;
+    slideCaption?.setAttribute("aria-live", shouldRotate ? "off" : "polite");
+    timerId = shouldRotate ? window.setInterval(() => showSlide(currentSlide + 1), 4200) : null;
   };
 
   if (slideshow && slides.length) {
@@ -588,42 +621,34 @@
         const idx = Number(dot.dataset.slideDot);
         if (!Number.isNaN(idx)) {
           showSlide(idx);
-          startTimer();
+          updateRotation();
         }
       });
     });
 
     prevBtn?.addEventListener("click", () => {
       showSlide(currentSlide - 1);
-      startTimer();
+      updateRotation();
     });
 
     nextBtn?.addEventListener("click", () => {
       showSlide(currentSlide + 1);
-      startTimer();
+      updateRotation();
     });
 
     toggleBtn?.addEventListener("click", () => {
       paused = !paused;
+      playbackRequested = !paused;
       syncToggleUi();
-      if (paused && timerId) {
-        window.clearInterval(timerId);
-        timerId = null;
-      } else {
-        startTimer();
-      }
+      updateRotation();
     });
 
     slideshow.addEventListener("keydown", (event) => {
-      if (event.key === "ArrowLeft") {
-        event.preventDefault();
-        showSlide(currentSlide - 1);
-        startTimer();
-      } else if (event.key === "ArrowRight") {
-        event.preventDefault();
-        showSlide(currentSlide + 1);
-        startTimer();
-      }
+      if (event.key !== "ArrowLeft" && event.key !== "ArrowRight") return;
+      event.preventDefault();
+      playbackRequested = false;
+      showSlide(currentSlide + (event.key === "ArrowLeft" ? -1 : 1));
+      updateRotation();
     });
 
     let touchStartX = null;
@@ -643,35 +668,50 @@
       touchStartY = null;
       if (Math.abs(dx) > 40 && Math.abs(dx) > Math.abs(dy)) {
         showSlide(currentSlide + (dx < 0 ? 1 : -1));
-        startTimer();
+        updateRotation();
       }
     }, { passive: true });
 
     slideshow.addEventListener("mouseenter", () => {
-      if (timerId) {
-        window.clearInterval(timerId);
-        timerId = null;
-      }
+      pointerOverSlideshow = true;
+      playbackRequested = false;
+      updateRotation();
     });
 
     slideshow.addEventListener("mouseleave", () => {
-      if (!paused) startTimer();
+      pointerOverSlideshow = false;
+      updateRotation();
+    });
+
+    slideshow.addEventListener("focusin", () => {
+      focusInSlideshow = true;
+      playbackRequested = false;
+      updateRotation();
+    });
+
+    slideshow.addEventListener("focusout", (event) => {
+      if (slideshow.contains(event.relatedTarget)) return;
+      focusInSlideshow = false;
+      updateRotation();
     });
 
     reducedMotion.addEventListener("change", () => {
       paused = reducedMotion.matches;
+      playbackRequested = false;
       syncToggleUi();
-      if (paused && timerId) {
-        window.clearInterval(timerId);
-        timerId = null;
-      } else {
-        startTimer();
-      }
+      updateRotation();
+    });
+
+    compactHero.addEventListener("change", () => {
+      pointerOverSlideshow = slideshow.matches(":hover");
+      focusInSlideshow = slideshow.contains(document.activeElement);
+      playbackRequested = false;
+      updateRotation();
     });
 
     syncToggleUi();
     showSlide(0);
-    startTimer();
+    updateRotation();
   }
 
   // Screenshot Lightbox Modal

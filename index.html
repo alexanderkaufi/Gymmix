@@ -9,18 +9,22 @@
   <meta property="og:type" content="website">
   <meta property="og:locale" content="de_DE">
   <meta property="og:site_name" content="GymMix">
+  <meta property="og:url" content="https://alexanderkaufi.github.io/Gymmix/">
   <meta property="og:title" content="GymMix – Krafttraining mit Plan. Jede Steigerung im Blick.">
   <meta property="og:description" content="Wähle Übungen nach Körperteil und Zielmuskel, protokolliere Sätze mit Technikbewertung und verfolge Gesamtvolumen, Maximallasten und Körpermaße – im Studio oder zu Hause.">
-  <meta property="og:image" content="_bilder/gymmix-training-im-studio-1200.jpg">
+  <meta property="og:image" content="https://alexanderkaufi.github.io/Gymmix/_bilder/gymmix-training-im-studio-1200.jpg">
+  <meta property="og:image:alt" content="Ein Sportler nutzt GymMix auf dem iPhone im Fitnessstudio.">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="GymMix – Krafttraining mit Plan. Jede Steigerung im Blick.">
   <meta name="twitter:description" content="Krafttraining ohne Ballast: Übungen nach Zielmuskel, Satz-Tracking mit 1–5 Sternen und alle Kennzahlen für Studio und zu Hause.">
-  <meta name="twitter:image" content="_bilder/gymmix-training-im-studio-1200.jpg">
+  <meta name="twitter:image" content="https://alexanderkaufi.github.io/Gymmix/_bilder/gymmix-training-im-studio-1200.jpg">
+  <meta name="twitter:image:alt" content="Ein Sportler nutzt GymMix auf dem iPhone im Fitnessstudio.">
   <title>GymMix – Krafttraining mit Plan. Jede Steigerung im Blick.</title>
+  <link rel="canonical" href="https://alexanderkaufi.github.io/Gymmix/">
   <link rel="icon" type="image/png" sizes="64x64" href="_bilder/favicon-64.png">
   <link rel="apple-touch-icon" sizes="180x180" href="_bilder/apple-touch-icon.png">
-  <link rel="stylesheet" href="css/style.css?v=20261128-1">
-  <script src="js/main.js?v=20261128-1" defer></script>
+  <link rel="stylesheet" href="css/style.css?v=20261204-2">
+  <script src="js/main.js?v=20261204-2" defer></script>
   <script type="application/ld+json">
     {
       "@context": "https://schema.org",
@@ -165,20 +169,40 @@
     <!-- Bento Split Hero -->
     <section class="hero" id="start" aria-labelledby="page-title">
       <div class="container hero-grid">
+        <figure class="hero-mobile-banner">
+          <img
+            src="_bilder/gymmix-training-im-studio-1200.jpg"
+            srcset="_bilder/gymmix-training-im-studio-1200.jpg 1200w, _bilder/gymmix-training-im-studio.jpg 2103w"
+            sizes="(max-width: 767px) calc(100vw - 1.75rem), 390px"
+            width="2103"
+            height="748"
+            alt="Ein Sportler nutzt GymMix auf dem iPhone im Fitnessstudio"
+            data-i18n-alt="alt.studioUse"
+            fetchpriority="high"
+            decoding="async"
+          >
+          <figcaption class="hero-mobile-slogan">
+            <span data-i18n="hero.focus">Fokus.</span>
+            <span data-i18n="hero.consistency">Beständigkeit.</span>
+            <span data-i18n="hero.success">Erfolg.</span>
+          </figcaption>
+        </figure>
+
         <div class="hero-copy">
           <div class="eyebrow-pill">
             <span class="eyebrow-dot" aria-hidden="true"></span>
             <span data-i18n="hero.eyebrow">iPhone &amp; Apple Watch · Krafttraining &amp; Muskelaufbau</span>
           </div>
+          <p class="hero-mobile-kicker" data-i18n="hero.mobileEyebrow">Für iPhone und Apple Watch</p>
 
           <h1 id="page-title" class="hero-title">
             <span data-i18n="hero.title1">Krafttraining mit Plan.</span>
             <span class="hero-title-accent" data-i18n="hero.title2">Jede Steigerung im Blick.</span>
           </h1>
 
-          <p class="hero-lead" data-i18n="hero.lead">
-            Wähle Übungen nach Körperteil und Zielmuskel, halte Gewicht, Wiederholungen
-            und Satzqualität fest und verfolge dein Gesamtvolumen – im Studio oder zu Hause.
+          <p class="hero-lead">
+            <span class="hero-lead-wide" data-i18n="hero.lead">Wähle Übungen nach Körperteil und Zielmuskel, halte Gewicht, Wiederholungen und Satzqualität fest und verfolge dein Gesamtvolumen – im Studio oder zu Hause.</span>
+            <span class="hero-lead-mobile" data-i18n="hero.mobileLead">Plane deine Übungen, halte Gewichte und Wiederholungen fest und sieh, wie du stärker wirst.</span>
           </p>
 
           <div class="hero-actions">
@@ -235,7 +259,7 @@
                 <img
                   src="_bilder/gymmix-training-im-studio-1200.jpg"
                   srcset="_bilder/gymmix-training-im-studio-1200.jpg 1200w, _bilder/gymmix-training-im-studio.jpg 2103w"
-                  sizes="(max-width: 960px) 92vw, 390px"
+                  sizes="(max-width: 767px) calc(100vw - 1.75rem), 390px"
                   width="2103"
                   height="748"
                   alt="Ein Sportler schaut im Fitnessstudio auf GymMix auf seinem iPhone"
@@ -314,18 +338,18 @@
             </button>
 
             <div class="slideshow-controls">
-              <div class="slideshow-caption">
+              <div class="slideshow-caption" aria-live="off" aria-atomic="true">
                 <strong id="slide-caption-title">Fokus. Beständigkeit. Erfolg.</strong>
                 <span id="slide-caption-sub">Krafttraining im Studio &amp; zu Hause</span>
               </div>
 
               <div class="slideshow-nav">
-                <div class="slideshow-dots" role="tablist" aria-label="Ansicht wählen" data-i18n-aria="slideshow.dotsAria">
-                  <button type="button" class="slide-dot is-active" data-slide-dot="0" aria-label="Studio-Ansicht" aria-selected="true"></button>
-                  <button type="button" class="slide-dot" data-slide-dot="1" aria-label="Trainingsplan" aria-selected="false"></button>
-                  <button type="button" class="slide-dot" data-slide-dot="2" aria-label="Übungsdatenbank" aria-selected="false"></button>
-                  <button type="button" class="slide-dot" data-slide-dot="3" aria-label="Satz-Erfassung" aria-selected="false"></button>
-                  <button type="button" class="slide-dot" data-slide-dot="4" aria-label="Statistik" aria-selected="false"></button>
+                <div class="slideshow-dots" role="group" aria-label="Ansicht wählen" data-i18n-aria="slideshow.dotsAria">
+                  <button type="button" class="slide-dot" data-slide-dot="0" aria-label="Studio-Ansicht" data-i18n-aria="slideshow.studio" aria-current="true"></button>
+                  <button type="button" class="slide-dot" data-slide-dot="1" aria-label="Trainingsplan" data-i18n-aria="slideshow.plan"></button>
+                  <button type="button" class="slide-dot" data-slide-dot="2" aria-label="Übungsdatenbank" data-i18n-aria="slideshow.library"></button>
+                  <button type="button" class="slide-dot" data-slide-dot="3" aria-label="Satz-Erfassung" data-i18n-aria="slideshow.set"></button>
+                  <button type="button" class="slide-dot" data-slide-dot="4" aria-label="Statistik" data-i18n-aria="slideshow.stats"></button>
                 </div>
 
                 <button
@@ -346,6 +370,22 @@
             </div>
           </div>
         </div>
+
+        <a class="hero-mobile-preview" href="#funktionen">
+          <div>
+            <p class="hero-mobile-kicker" data-i18n="hero.previewLabel">So sieht GymMix aus</p>
+            <h2 data-i18n="c1.title">Einheit zusammenstellen</h2>
+            <p data-i18n="hero.previewText">Wähle die Übungen für deinen nächsten Trainingstag aus.</p>
+          </div>
+          <img
+            src="_bilder/app-training.png"
+            width="640"
+            height="1390"
+            alt="Trainingsplan mit zusammengestellten Übungen in GymMix"
+            data-i18n-alt="alt.plan"
+            decoding="async"
+          >
+        </a>
       </div>
     </section>
 
