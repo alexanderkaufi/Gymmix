@@ -23,8 +23,8 @@
   <link rel="canonical" href="https://alexanderkaufi.github.io/Gymmix/">
   <link rel="icon" type="image/png" sizes="64x64" href="_bilder/favicon-64.png">
   <link rel="apple-touch-icon" sizes="180x180" href="_bilder/apple-touch-icon.png">
-  <link rel="stylesheet" href="css/style.css?v=20261204-2">
-  <script src="js/main.js?v=20261204-2" defer></script>
+  <link rel="stylesheet" href="css/style.css?v=20261204-3">
+  <script src="js/main.js?v=20261204-3" defer></script>
   <script type="application/ld+json">
     {
       "@context": "https://schema.org",
@@ -166,14 +166,14 @@
   </div>
 
   <main id="inhalt" tabindex="-1">
-    <!-- Bento Split Hero -->
+    <!-- Homepage introduction -->
     <section class="hero" id="start" aria-labelledby="page-title">
       <div class="container hero-grid">
-        <figure class="hero-mobile-banner">
+        <figure class="hero-banner">
           <img
             src="_bilder/gymmix-training-im-studio-1200.jpg"
             srcset="_bilder/gymmix-training-im-studio-1200.jpg 1200w, _bilder/gymmix-training-im-studio.jpg 2103w"
-            sizes="(max-width: 767px) calc(100vw - 1.75rem), 390px"
+            sizes="(max-width: 767px) calc(100vw - 1.75rem), (max-width: 1240px) calc(100vw - 2.5rem), 1200px"
             width="2103"
             height="748"
             alt="Ein Sportler nutzt GymMix auf dem iPhone im Fitnessstudio"
@@ -181,7 +181,7 @@
             fetchpriority="high"
             decoding="async"
           >
-          <figcaption class="hero-mobile-slogan">
+          <figcaption class="hero-slogan">
             <span data-i18n="hero.focus">Fokus.</span>
             <span data-i18n="hero.consistency">Beständigkeit.</span>
             <span data-i18n="hero.success">Erfolg.</span>
@@ -189,21 +189,14 @@
         </figure>
 
         <div class="hero-copy">
-          <div class="eyebrow-pill">
-            <span class="eyebrow-dot" aria-hidden="true"></span>
-            <span data-i18n="hero.eyebrow">iPhone &amp; Apple Watch · Krafttraining &amp; Muskelaufbau</span>
-          </div>
-          <p class="hero-mobile-kicker" data-i18n="hero.mobileEyebrow">Für iPhone und Apple Watch</p>
+          <p class="hero-kicker" data-i18n="hero.eyebrow">Für iPhone und Apple Watch</p>
 
           <h1 id="page-title" class="hero-title">
             <span data-i18n="hero.title1">Krafttraining mit Plan.</span>
             <span class="hero-title-accent" data-i18n="hero.title2">Jede Steigerung im Blick.</span>
           </h1>
 
-          <p class="hero-lead">
-            <span class="hero-lead-wide" data-i18n="hero.lead">Wähle Übungen nach Körperteil und Zielmuskel, halte Gewicht, Wiederholungen und Satzqualität fest und verfolge dein Gesamtvolumen – im Studio oder zu Hause.</span>
-            <span class="hero-lead-mobile" data-i18n="hero.mobileLead">Plane deine Übungen, halte Gewichte und Wiederholungen fest und sieh, wie du stärker wirst.</span>
-          </p>
+          <p class="hero-lead" data-i18n="hero.lead">Plane deine Übungen, halte Gewichte und Wiederholungen fest und sieh, wie du stärker wirst.</p>
 
           <div class="hero-actions">
             <a class="btn btn-primary" href="https://apps.apple.com/de/app/gymmix-workoutplan-gym-log/id6746069110" target="_blank" rel="noopener noreferrer" data-store-link>
@@ -213,167 +206,12 @@
                 <path d="m12 5 7 7-7 7"/>
               </svg>
             </a>
-            <a class="btn btn-secondary" href="#funktionen" data-i18n="hero.secondary">Funktionen entdecken</a>
-          </div>
-
-          <div class="hero-meta">
-            <span class="hero-meta-item">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <rect x="6" y="2" width="12" height="20" rx="2.5"/>
-                <path d="M12 18h.01"/>
-              </svg>
-              <span data-i18n="hero.meta1">iPhone &amp; Apple Watch</span>
-            </span>
-            <span class="hero-meta-item">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <path d="M2 12s3-7 10-7 10 7 10 7-3 7-10 7-10-7-10-7Z"/>
-                <circle cx="12" cy="12" r="3"/>
-              </svg>
-              <span data-i18n="hero.meta2">Offline-First · Ohne Account</span>
-            </span>
-            <span class="hero-meta-item">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <circle cx="12" cy="12" r="10"/>
-                <path d="M2 12h20"/>
-                <path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/>
-              </svg>
-              <span data-i18n="hero.meta3">37 Sprachen</span>
-            </span>
           </div>
         </div>
 
-        <div class="hero-stage">
-          <div class="hero-stage-glow" aria-hidden="true"></div>
-          <div
-            id="hero-slideshow"
-            class="hero-slideshow"
-            role="region"
-            aria-roledescription="carousel"
-            aria-label="GymMix App-Vorschau"
-            data-i18n-aria="slideshow.aria"
-            data-tilt-card
-            tabindex="0"
-          >
-            <div class="slideshow-track">
-              <figure class="slide-item slide-item--cover is-active" data-slide-index="0">
-                <img
-                  src="_bilder/gymmix-training-im-studio-1200.jpg"
-                  srcset="_bilder/gymmix-training-im-studio-1200.jpg 1200w, _bilder/gymmix-training-im-studio.jpg 2103w"
-                  sizes="(max-width: 767px) calc(100vw - 1.75rem), 390px"
-                  width="2103"
-                  height="748"
-                  alt="Ein Sportler schaut im Fitnessstudio auf GymMix auf seinem iPhone"
-                  data-i18n-alt="alt.studio"
-                  fetchpriority="high"
-                  decoding="async"
-                >
-              </figure>
-
-              <figure class="slide-item slide-item--ui" data-slide-index="1" aria-hidden="true">
-                <img
-                  src="_bilder/app-training.png"
-                  width="640"
-                  height="1390"
-                  alt="Trainingsplan mit zusammengestellten Übungen in GymMix"
-                  data-i18n-alt="alt.plan"
-                  decoding="async"
-                >
-              </figure>
-
-              <figure class="slide-item slide-item--ui" data-slide-index="2" aria-hidden="true">
-                <img
-                  src="_bilder/app-exercise.png"
-                  width="640"
-                  height="1390"
-                  alt="Übung Langhantel-Curls in der GymMix-Übungsdatenbank"
-                  data-i18n-alt="alt.exercise"
-                  decoding="async"
-                >
-              </figure>
-
-              <figure class="slide-item slide-item--ui" data-slide-index="3" aria-hidden="true">
-                <img
-                  src="_bilder/app-set.png"
-                  width="640"
-                  height="1390"
-                  alt="Satzansicht mit Gewicht, Wiederholungen und Qualitätsbewertung"
-                  data-i18n-alt="alt.set"
-                  decoding="async"
-                >
-              </figure>
-
-              <figure class="slide-item slide-item--ui" data-slide-index="4" aria-hidden="true">
-                <img
-                  src="_bilder/app-statistics.png"
-                  width="481"
-                  height="1041"
-                  alt="Diagramm aus der GymMix-Trainingsstatistik mit Verlauf und Körperdaten"
-                  data-i18n-alt="alt.stats"
-                  decoding="async"
-                >
-              </figure>
-            </div>
-
-            <button
-              type="button"
-              class="slide-arrow slide-arrow--prev"
-              id="slide-prev"
-              aria-label="Vorherige Ansicht"
-              data-i18n-aria="slideshow.prev"
-            >
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <path d="m15 18-6-6 6-6"/>
-              </svg>
-            </button>
-            <button
-              type="button"
-              class="slide-arrow slide-arrow--next"
-              id="slide-next"
-              aria-label="Nächste Ansicht"
-              data-i18n-aria="slideshow.next"
-            >
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <path d="m9 18 6-6-6-6"/>
-              </svg>
-            </button>
-
-            <div class="slideshow-controls">
-              <div class="slideshow-caption" aria-live="off" aria-atomic="true">
-                <strong id="slide-caption-title">Fokus. Beständigkeit. Erfolg.</strong>
-                <span id="slide-caption-sub">Krafttraining im Studio &amp; zu Hause</span>
-              </div>
-
-              <div class="slideshow-nav">
-                <div class="slideshow-dots" role="group" aria-label="Ansicht wählen" data-i18n-aria="slideshow.dotsAria">
-                  <button type="button" class="slide-dot" data-slide-dot="0" aria-label="Studio-Ansicht" data-i18n-aria="slideshow.studio" aria-current="true"></button>
-                  <button type="button" class="slide-dot" data-slide-dot="1" aria-label="Trainingsplan" data-i18n-aria="slideshow.plan"></button>
-                  <button type="button" class="slide-dot" data-slide-dot="2" aria-label="Übungsdatenbank" data-i18n-aria="slideshow.library"></button>
-                  <button type="button" class="slide-dot" data-slide-dot="3" aria-label="Satz-Erfassung" data-i18n-aria="slideshow.set"></button>
-                  <button type="button" class="slide-dot" data-slide-dot="4" aria-label="Statistik" data-i18n-aria="slideshow.stats"></button>
-                </div>
-
-                <button
-                  id="slideshow-toggle"
-                  class="slide-toggle-btn"
-                  type="button"
-                  aria-label="Diashow pausieren"
-                >
-                  <svg class="icon-pause" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-                    <rect x="6" y="5" width="4" height="14" rx="1"/>
-                    <rect x="14" y="5" width="4" height="14" rx="1"/>
-                  </svg>
-                  <svg class="icon-play" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" hidden>
-                    <polygon points="7 5 19 12 7 19"/>
-                  </svg>
-                </button>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <a class="hero-mobile-preview" href="#funktionen">
+        <a class="hero-preview" href="#funktionen">
           <div>
-            <p class="hero-mobile-kicker" data-i18n="hero.previewLabel">So sieht GymMix aus</p>
+            <p class="hero-kicker" data-i18n="hero.previewLabel">So sieht GymMix aus</p>
             <h2 data-i18n="c1.title">Einheit zusammenstellen</h2>
             <p data-i18n="hero.previewText">Wähle die Übungen für deinen nächsten Trainingstag aus.</p>
           </div>

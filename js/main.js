@@ -3,8 +3,6 @@
   root.classList.add("has-js");
 
   const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
-  const finePointer = window.matchMedia("(hover: hover) and (pointer: fine)");
-  const compactHero = window.matchMedia("(max-width: 767px)");
 
   const STORE_URLS = {
     de: "https://apps.apple.com/de/app/gymmix-workoutplan-gym-log/id6746069110",
@@ -66,23 +64,6 @@
     }
   };
 
-  const slideCaptions = {
-    de: [
-      { title: "Fokus. Beständigkeit. Erfolg.", sub: "Krafttraining im Studio & zu Hause" },
-      { title: "01 · Planen", sub: "Workouts nach Zielmuskel zusammenstellen" },
-      { title: "02 · Auswählen", sub: "Geräte, Freihanteln, Körpergewicht & Eigene" },
-      { title: "03 · Erfassen", sub: "Gewicht, Wdh. & 1–5 Sterne Ausführungsqualität" },
-      { title: "04 · Auswerten", sub: "Dauer, Volumen, Maximallasten & Maße" }
-    ],
-    en: [
-      { title: "Focus. Consistency. Progress.", sub: "Strength training at the gym or at home" },
-      { title: "01 · Plan", sub: "Build workouts by target muscle" },
-      { title: "02 · Choose", sub: "Machines, free weights, bodyweight & custom" },
-      { title: "03 · Log", sub: "Weight, reps & 1–5 star set quality" },
-      { title: "04 · Analyze", sub: "Duration, volume, max loads & body metrics" }
-    ]
-  };
-
   const lightboxTitles = {
     de: {
       c1: "01 · Trainingsplan zusammenstellen",
@@ -116,36 +97,17 @@
       "nav.open": "Menü öffnen",
       "nav.close": "Menü schließen",
 
-      "hero.eyebrow": "iPhone & Apple Watch · Krafttraining & Muskelaufbau",
-      "hero.mobileEyebrow": "Für iPhone und Apple Watch",
+      "hero.eyebrow": "Für iPhone und Apple Watch",
       "hero.focus": "Fokus.",
       "hero.consistency": "Beständigkeit.",
       "hero.success": "Erfolg.",
       "hero.title1": "Krafttraining mit Plan.",
       "hero.title2": "Jede Steigerung im Blick.",
-      "hero.lead": "Wähle Übungen nach Körperteil und Zielmuskel, halte Gewicht, Wiederholungen und Satzqualität fest und verfolge dein Gesamtvolumen – im Studio oder zu Hause.",
-      "hero.mobileLead": "Plane deine Übungen, halte Gewichte und Wiederholungen fest und sieh, wie du stärker wirst.",
+      "hero.lead": "Plane deine Übungen, halte Gewichte und Wiederholungen fest und sieh, wie du stärker wirst.",
       "hero.previewLabel": "So sieht GymMix aus",
       "hero.previewText": "Wähle die Übungen für deinen nächsten Trainingstag aus.",
       "hero.cta": "GymMix im App Store",
-      "hero.secondary": "Funktionen entdecken",
-      "hero.meta1": "iPhone & Apple Watch",
-      "hero.meta2": "Offline-First · Ohne Account",
-      "hero.meta3": "37 Sprachen",
 
-      "slideshow.aria": "GymMix App-Vorschau",
-      "slideshow.prev": "Vorherige Ansicht",
-      "slideshow.next": "Nächste Ansicht",
-      "slideshow.dotsAria": "Ansicht wählen",
-      "slideshow.studio": "Studio-Ansicht",
-      "slideshow.plan": "Trainingsplan",
-      "slideshow.library": "Übungsdatenbank",
-      "slideshow.set": "Satz-Erfassung",
-      "slideshow.stats": "Statistik",
-      "slideshow.pause": "Diashow pausieren",
-      "slideshow.play": "Diashow abspielen",
-
-      "alt.studio": "Ein Sportler schaut im Fitnessstudio auf GymMix auf seinem iPhone",
       "alt.studioUse": "Ein Sportler nutzt GymMix auf dem iPhone im Fitnessstudio",
       "alt.plan": "Trainingsplan mit zusammengestellten Übungen und der Schaltfläche Übung hinzufügen in GymMix",
       "alt.exercise": "Übung Langhantel-Curls in der GymMix-Übungsdatenbank",
@@ -293,36 +255,17 @@
       "nav.open": "Open menu",
       "nav.close": "Close menu",
 
-      "hero.eyebrow": "iPhone & Apple Watch · Strength & Hypertrophy",
-      "hero.mobileEyebrow": "For iPhone and Apple Watch",
+      "hero.eyebrow": "For iPhone and Apple Watch",
       "hero.focus": "Focus.",
       "hero.consistency": "Consistency.",
       "hero.success": "Progress.",
       "hero.title1": "Structured strength training.",
       "hero.title2": "Every gain in view.",
-      "hero.lead": "Choose exercises by body part and target muscle, log weight, reps, and set quality, and track your total volume – at the gym or at home.",
-      "hero.mobileLead": "Plan your exercises, log your weights and reps, and see how you get stronger.",
+      "hero.lead": "Plan your exercises, log your weights and reps, and see how you get stronger.",
       "hero.previewLabel": "See GymMix in action",
       "hero.previewText": "Pick the exercises for your next workout.",
       "hero.cta": "GymMix on the App Store",
-      "hero.secondary": "Explore features",
-      "hero.meta1": "iPhone & Apple Watch",
-      "hero.meta2": "Offline-First · No Account",
-      "hero.meta3": "37 Languages",
 
-      "slideshow.aria": "GymMix App Preview",
-      "slideshow.prev": "Previous view",
-      "slideshow.next": "Next view",
-      "slideshow.dotsAria": "Choose view",
-      "slideshow.studio": "Gym view",
-      "slideshow.plan": "Training plan",
-      "slideshow.library": "Exercise library",
-      "slideshow.set": "Set logging",
-      "slideshow.stats": "Statistics",
-      "slideshow.pause": "Pause slideshow",
-      "slideshow.play": "Play slideshow",
-
-      "alt.studio": "An athlete looking at GymMix on his iPhone at the gym",
       "alt.studioUse": "An athlete using GymMix on iPhone at the gym",
       "alt.plan": "Workout plan view with selected exercises in GymMix",
       "alt.exercise": "Barbell curls exercise inside the GymMix exercise library",
@@ -457,8 +400,6 @@
 
   let currentLang = "de";
   let currentLibTab = "machines";
-  let currentSlide = 0;
-  let paused = reducedMotion.matches;
 
   // Floating Pill Header Scroll State
   const header = document.getElementById("site-header");
@@ -556,164 +497,6 @@
     });
   });
 
-  // Hero Bento Slideshow (Dots + Arrows + Touch Swipe + Keyboard)
-  const slideshow = document.getElementById("hero-slideshow");
-  const slides = slideshow ? Array.from(slideshow.querySelectorAll("[data-slide-index]")) : [];
-  const dots = slideshow ? Array.from(slideshow.querySelectorAll("[data-slide-dot]")) : [];
-  const toggleBtn = document.getElementById("slideshow-toggle");
-  const prevBtn = document.getElementById("slide-prev");
-  const nextBtn = document.getElementById("slide-next");
-  const captionTitle = document.getElementById("slide-caption-title");
-  const captionSub = document.getElementById("slide-caption-sub");
-  const slideCaption = captionTitle?.parentElement;
-  const iconPause = toggleBtn?.querySelector(".icon-pause");
-  const iconPlay = toggleBtn?.querySelector(".icon-play");
-  let timerId = null;
-  let pointerOverSlideshow = false;
-  let focusInSlideshow = false;
-  let playbackRequested = false;
-
-  const updateSlideCaption = () => {
-    const list = slideCaptions[currentLang] || slideCaptions.de;
-    if (captionTitle && captionSub && list[currentSlide]) {
-      captionTitle.textContent = list[currentSlide].title;
-      captionSub.textContent = list[currentSlide].sub;
-    }
-  };
-
-  const showSlide = (index) => {
-    if (!slides.length) return;
-    currentSlide = (index + slides.length) % slides.length;
-    slides.forEach((slide, i) => {
-      const active = i === currentSlide;
-      slide.classList.toggle("is-active", active);
-      slide.setAttribute("aria-hidden", String(!active));
-    });
-    dots.forEach((dot, i) => {
-      if (i === currentSlide) {
-        dot.setAttribute("aria-current", "true");
-      } else {
-        dot.removeAttribute("aria-current");
-      }
-    });
-    updateSlideCaption();
-  };
-
-  const syncToggleUi = () => {
-    if (!toggleBtn) return;
-    const dict = translations[currentLang];
-    toggleBtn.setAttribute("aria-label", paused ? dict["slideshow.play"] : dict["slideshow.pause"]);
-    if (iconPause) iconPause.hidden = paused;
-    if (iconPlay) iconPlay.hidden = !paused;
-  };
-
-  const updateRotation = () => {
-    if (timerId !== null) window.clearInterval(timerId);
-    const interactionPausesRotation = !playbackRequested && (pointerOverSlideshow || focusInSlideshow);
-    const shouldRotate = !compactHero.matches && !paused && !interactionPausesRotation && slides.length > 1;
-    slideCaption?.setAttribute("aria-live", shouldRotate ? "off" : "polite");
-    timerId = shouldRotate ? window.setInterval(() => showSlide(currentSlide + 1), 4200) : null;
-  };
-
-  if (slideshow && slides.length) {
-    dots.forEach((dot) => {
-      dot.addEventListener("click", () => {
-        const idx = Number(dot.dataset.slideDot);
-        if (!Number.isNaN(idx)) {
-          showSlide(idx);
-          updateRotation();
-        }
-      });
-    });
-
-    prevBtn?.addEventListener("click", () => {
-      showSlide(currentSlide - 1);
-      updateRotation();
-    });
-
-    nextBtn?.addEventListener("click", () => {
-      showSlide(currentSlide + 1);
-      updateRotation();
-    });
-
-    toggleBtn?.addEventListener("click", () => {
-      paused = !paused;
-      playbackRequested = !paused;
-      syncToggleUi();
-      updateRotation();
-    });
-
-    slideshow.addEventListener("keydown", (event) => {
-      if (event.key !== "ArrowLeft" && event.key !== "ArrowRight") return;
-      event.preventDefault();
-      playbackRequested = false;
-      showSlide(currentSlide + (event.key === "ArrowLeft" ? -1 : 1));
-      updateRotation();
-    });
-
-    let touchStartX = null;
-    let touchStartY = null;
-    slideshow.addEventListener("touchstart", (event) => {
-      const touch = event.changedTouches[0];
-      touchStartX = touch.clientX;
-      touchStartY = touch.clientY;
-    }, { passive: true });
-
-    slideshow.addEventListener("touchend", (event) => {
-      if (touchStartX === null || touchStartY === null) return;
-      const touch = event.changedTouches[0];
-      const dx = touch.clientX - touchStartX;
-      const dy = touch.clientY - touchStartY;
-      touchStartX = null;
-      touchStartY = null;
-      if (Math.abs(dx) > 40 && Math.abs(dx) > Math.abs(dy)) {
-        showSlide(currentSlide + (dx < 0 ? 1 : -1));
-        updateRotation();
-      }
-    }, { passive: true });
-
-    slideshow.addEventListener("mouseenter", () => {
-      pointerOverSlideshow = true;
-      playbackRequested = false;
-      updateRotation();
-    });
-
-    slideshow.addEventListener("mouseleave", () => {
-      pointerOverSlideshow = false;
-      updateRotation();
-    });
-
-    slideshow.addEventListener("focusin", () => {
-      focusInSlideshow = true;
-      playbackRequested = false;
-      updateRotation();
-    });
-
-    slideshow.addEventListener("focusout", (event) => {
-      if (slideshow.contains(event.relatedTarget)) return;
-      focusInSlideshow = false;
-      updateRotation();
-    });
-
-    reducedMotion.addEventListener("change", () => {
-      paused = reducedMotion.matches;
-      playbackRequested = false;
-      syncToggleUi();
-      updateRotation();
-    });
-
-    compactHero.addEventListener("change", () => {
-      pointerOverSlideshow = slideshow.matches(":hover");
-      focusInSlideshow = slideshow.contains(document.activeElement);
-      playbackRequested = false;
-      updateRotation();
-    });
-
-    syncToggleUi();
-    showSlide(0);
-    updateRotation();
-  }
-
   // Screenshot Lightbox Modal
   const lightbox = document.getElementById("image-lightbox");
   const lightboxImg = document.getElementById("lightbox-img");
@@ -798,8 +581,6 @@
     });
 
     renderLibraryTab(currentLibTab);
-    updateSlideCaption();
-    syncToggleUi();
 
     if (menuToggle) {
       const isOpen = menuToggle.getAttribute("aria-expanded") === "true";
@@ -831,24 +612,6 @@
   const urlLang = new URLSearchParams(window.location.search).get("lang");
   if (urlLang === "en" || urlLang === "de") initialLang = urlLang;
   applyLanguage(initialLang, false);
-
-  // Subtle 3D Tilt on Bento Stage
-  if (finePointer.matches && !reducedMotion.matches) {
-    document.querySelectorAll("[data-tilt-card]").forEach((card) => {
-      card.addEventListener("mousemove", (event) => {
-        const rect = card.getBoundingClientRect();
-        const x = (event.clientX - rect.left) / rect.width - 0.5;
-        const y = (event.clientY - rect.top) / rect.height - 0.5;
-        card.style.setProperty("--tilt-x", `${(-y * 5).toFixed(2)}deg`);
-        card.style.setProperty("--tilt-y", `${(x * 5).toFixed(2)}deg`);
-      });
-
-      card.addEventListener("mouseleave", () => {
-        card.style.setProperty("--tilt-x", "0deg");
-        card.style.setProperty("--tilt-y", "0deg");
-      });
-    });
-  }
 
   // Reveal Animation
   const reveals = Array.from(document.querySelectorAll(".reveal"));
