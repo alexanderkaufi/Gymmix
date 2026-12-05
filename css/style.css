@@ -476,7 +476,7 @@ ul {
 .hero-preview img {
   width: 100%;
   height: auto;
-  max-height: 210px;
+  aspect-ratio: 5 / 4;
   border-radius: 8px;
   object-fit: cover;
   object-position: top;
@@ -1621,10 +1621,6 @@ html.has-js .reveal.is-visible {
 
   .hero-preview p:not(.hero-kicker) {
     font-size: 0.875rem;
-  }
-
-  .hero-preview img {
-    max-height: 142px;
   }
 
   .nav {
